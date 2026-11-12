@@ -1,0 +1,42 @@
+{
+  "chapter": 6,
+  "status": "passed",
+  "selected_paths": [
+    "/project/backend/tests"
+  ],
+  "scope": "Deterministic chapter contracts and negative cases; no model-quality or production claim",
+  "source_sha256": {
+    "backend/app/__init__.py": "c9405f11d69ef749318c3112282eed642c96d56aa18571be5451eff518529f70",
+    "backend/app/compatibility.py": "9742d7cfd8346fe8a68746e01cdaaf62fa88df2ee5b429f74ec54a3b59bdacb8",
+    "backend/app/vehicle_adapter.py": "0d4a5ef7192e1005264de8c534951dde7ce6be72a1dce7900de475c74e66afa9",
+    "backend/app/vehicle_agent.py": "52599ba7405bdc558cd289e8086cc15e9885531efb783fd0a8c16fc23be1f994",
+    "backend/app/vehicle_api.py": "214ed16dd3aaa7c9a3be3ccb924ada7c6b9f695ecac14981d219412b556d0d69",
+    "backend/app/vehicle_domain.py": "f1438cb4b7ae5f487034bc48765da96aba8dd30f38c4e984ee667fd14391006f",
+    "backend/app/vehicle_mcp.py": "17962fa2ee3a0f0a48a4e2e36ccf6e3d64a9739fe3a8f4f3e14fdd1cc4e30bdd",
+    "backend/app/vehicle_models.py": "405838cd03f1a172dcff3efe089c46218e6522f7f357a33a118d2ca45dd6db7f",
+    "backend/app/vehicle_store.py": "266e99cefaa362c11336ee3fa050b2df616ba10c389858bfcde5b23cab825efd",
+    "backend/app/vehicle_telemetry.py": "757712ce9513b3c2b33e779a12aec75c4f89f17c8b449a37bbedb6f5e50adfc1",
+    "backend/tests/test_compatibility.py": "8d8623d3ca5984960f2381b32352ac21d2d5dfbf362effee81d4fadc685a5ae8",
+    "backend/tests/test_vehicle_api.py": "1c0f512314c1e7316576a07d8bcc1a05e1d1b8514b3d6b3c6b0235bbc2c6f1ed",
+    "backend/tests/test_vehicle_domain.py": "a305ca9aeb081ac12be26fe6b1591d0ed63dfa19ce89b6636a3a068dbdd8be17",
+    "backend/tests/test_vehicle_mcp_protocol.py": "6facf332248df7de065014ebbeb32e43bb60f831634d91af0db72612c0b9786b"
+  },
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-o",
+    "asyncio_default_fixture_loop_scope=function",
+    "--junitxml=/tmp/learner-results.xml",
+    "/project/backend/tests"
+  ],
+  "exit_code": 0,
+  "tests": 12,
+  "skipped": 0,
+  "failures": [],
+  "next_step": "Explain the invariants and complete the independent exercise.",
+  "seconds": 4.625
+}
